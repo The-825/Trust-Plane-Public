@@ -1,0 +1,28 @@
+{
+  "name": "Example Report Agent",
+  "description": "Fictional agent that drafts weekly status reports. Example only.",
+  "supportedInterfaces": [
+    { "url": "https://agent.example.com/a2a", "protocolBinding": "JSONRPC", "tenant": "", "protocolVersion": "1.0" }
+  ],
+  "provider": { "organization": "Example Co", "url": "https://example.com" },
+  "version": "1.0.0",
+  "documentationUrl": "https://example.com/docs/report-agent",
+  "capabilities": { "streaming": false, "pushNotifications": false, "extensions": [], "extendedAgentCard": false },
+  "securitySchemes": {
+    "bearer": { "httpAuthSecurityScheme": { "description": "Scoped bearer token", "scheme": "Bearer", "bearerFormat": "opaque" } }
+  },
+  "securityRequirements": [{ "schemes": { "bearer": { "list": [] } } }],
+  "defaultInputModes": ["application/json"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {
+      "id": "report.draft",
+      "name": "Draft status report",
+      "description": "Drafts a weekly status report from a list of completed tasks. Does not send it.",
+      "tags": ["reports"],
+      "examples": ["Draft this week's status report from these tasks."],
+      "inputModes": ["application/json"],
+      "outputModes": ["application/json"]
+    }
+  ]
+}
