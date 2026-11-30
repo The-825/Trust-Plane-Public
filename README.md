@@ -69,3 +69,7 @@ The preview makes no network call. Running it needs a credential with the docume
 Email outreach@the825.co. Replies within 2 business days. Never send credentials or card details.
 
 Trust Plane is a product of 825 Consulting. Terms: https://trust.the825.co/terms. Privacy: https://trust.the825.co/privacy.
+
+## License
+
+The docs and examples in this repository are MIT licensed; see [LICENSE](LICENSE). The hosted Trust Plane service is covered by its Terms, not this license.
