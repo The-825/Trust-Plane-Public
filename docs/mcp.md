@@ -1,6 +1,6 @@
 # Connecting over MCP
 
-Trust Plane speaks MCP over Streamable HTTP at `https://trust.the825.co/mcp`. Every request needs `Authorization: Bearer <token>`.
+Trust Plane speaks MCP over Streamable HTTP at `https://trust.the825.co/mcp`. Discovery (`initialize`, `ping` and `tools/list`) answers without a credential so clients and directories can see what is offered. Every tool call needs `Authorization: Bearer <token>`.
 
 ## Getting a token
 
