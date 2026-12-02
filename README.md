@@ -1,6 +1,7 @@
 # Trust Plane
 
 [![A2A Trust Plane on Glama](https://glama.ai/mcp/connectors/io.github.The-825/a2a-trust-plane/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.The-825/a2a-trust-plane)
+[![A2A Trust Plane on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-the-825-a2a-trust-plane?utm_source=badge)
 
 Trust Plane keeps multi-agent work recoverable. When one AI agent stops mid-task, the next one picks up from the last valid checkpoint, under fresh and scoped permission, and you get a receipt that says what was actually checked.
 
